@@ -1,6 +1,6 @@
-##Meeting Notes
+
 		
-	2016-09-22
+	##2016-09-22
 		
 		- Database technology?
 			- NOSQL officially
