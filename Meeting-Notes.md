@@ -27,5 +27,5 @@
 		- Submit review/form
 		- Click review
 	- Cody
-		- TBD (Probably login/account)
-		- TBD (Probably login/account)
+		- Login
+		- Account Edit
