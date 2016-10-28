@@ -54,3 +54,33 @@
 		1. Data
 		2. Logout
 		3. Record Reviews
+
+##2016-10-27
+
+- Intervention with Sean
+	- Terms of his continuing in the group:
+		- 80% code coverage by Tuesday
+		- No help from group members
+		- Not allowed to miss another class
+
+- Weekend Tasks
+	- Updated PivotalTracker for the weekend
+	- Cody
+		- refine Facebook integration
+		- user accounts in DB*
+	- Zac
+		- search page
+		- advanced search
+		- JSON Display
+	- Austin
+		- search index
+		- main page
+		- rating functionality
+	- Bucket
+		- connect friends
+		- write tests
+
+- Future Meetings
+	- 10/28 5pm-8pm (Library)
+	- 10/30 TBD
+    
