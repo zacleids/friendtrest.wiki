@@ -84,3 +84,6 @@
 	- 10/28 5pm-8pm (Library)
 	- 10/30 TBD
     
+- Update Wiki
+        - add UML and Wireframes
+        - add slides
