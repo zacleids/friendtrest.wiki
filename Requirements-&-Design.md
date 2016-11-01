@@ -18,5 +18,5 @@
 [Item Adder](https://csumb.mybalsamiq.com/mockups/5038901.png?key=7a887398afd31b4d5ff41c2cef64bf9c67be35f2)<br>
 
 ## UML
-[headtail Functionality](https://drive.google.com/file/d/0ByUPNqQxRJXzemE0WEVHZ1BDaVU/view?usp=sharing)
+[headtail Functionality](https://drive.google.com/file/d/0ByUPNqQxRJXzemE0WEVHZ1BDaVU/view?usp=sharing)<br>
 [Search Back-end](https://drive.google.com/file/d/0ByUPNqQxRJXzQWt0aEtmUnpDb2s/view)
