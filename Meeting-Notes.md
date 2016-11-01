@@ -1,3 +1,60 @@
+##2016-10-27
+
+- Intervention with Sean
+	- Terms of his continuing in the group:
+		- 80% code coverage by Tuesday
+		- No help from group members
+		- Not allowed to miss another class
+
+- Weekend Tasks
+	- Updated PivotalTracker for the weekend
+	- Cody
+		- refine Facebook integration
+		- user accounts in DB*
+	- Zac
+		- search page
+		- advanced search
+		- JSON Display
+	- Austin
+		- search index
+		- main page
+		- rating functionality
+	- Bucket
+		- connect friends
+		- write tests
+
+- Future Meetings
+	- 10/28 5pm-8pm (Library)
+	- 10/30 TBD
+    
+- Update Wiki<br>
+        - add UML and Wireframes<br>
+        - add slides
+
+##2016-10-13
+
+- Urgent Tasks (In order of importance)
+	- Cody
+		1. Login Page
+			- Cosmetic (DONE)
+			- Functionality
+		2. Facebook Login
+	- Zac
+		1. Database
+		2. Search
+		3. Add data (Admin)
+	- Austin
+		1. Dashboard
+			- Cosmetic
+			- Link to other pages
+			- Display dummy content
+		2. Database
+	
+	- Everyone
+		1. Data
+		2. Logout
+		3. Record Reviews
+
 ##2016-09-22
 		
 - Database technology?
@@ -30,60 +87,3 @@
 		- Login
 		- Account Edit
 
-
-##2016-10-13
-
-- Urgent Tasks (In order of importance)
-	- Cody
-		1. Login Page
-			- Cosmetic (DONE)
-			- Functionality
-		2. Facebook Login
-	- Zac
-		1. Database
-		2. Search
-		3. Add data (Admin)
-	- Austin
-		1. Dashboard
-			- Cosmetic
-			- Link to other pages
-			- Display dummy content
-		2. Database
-	
-	- Everyone
-		1. Data
-		2. Logout
-		3. Record Reviews
-
-##2016-10-27
-
-- Intervention with Sean
-	- Terms of his continuing in the group:
-		- 80% code coverage by Tuesday
-		- No help from group members
-		- Not allowed to miss another class
-
-- Weekend Tasks
-	- Updated PivotalTracker for the weekend
-	- Cody
-		- refine Facebook integration
-		- user accounts in DB*
-	- Zac
-		- search page
-		- advanced search
-		- JSON Display
-	- Austin
-		- search index
-		- main page
-		- rating functionality
-	- Bucket
-		- connect friends
-		- write tests
-
-- Future Meetings
-	- 10/28 5pm-8pm (Library)
-	- 10/30 TBD
-    
-- Update Wiki
-        - add UML and Wireframes
-        - add slides
