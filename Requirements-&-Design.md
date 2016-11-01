@@ -22,5 +22,5 @@
 ## UML/Sequence
 [headtail Functionality](https://drive.google.com/file/d/0ByUPNqQxRJXzemE0WEVHZ1BDaVU/view?usp=sharing)<br>
 [Search Back-end](https://drive.google.com/file/d/0ByUPNqQxRJXzQWt0aEtmUnpDb2s/view)<br>
-[Item UML and Search Sequence](https://drive.google.com/file/d/0BwvUAe1xEifHU2c2XzRib2tCcFE/view)<br>
+[Item UML and Search Sequence](https://drive.google.com/file/d/0B-6M5jsom2S1SGRFc1NITWd3UkU/view?usp=sharing)<br>
 [Account/Admin/Review](https://drive.google.com/file/d/0B-6M5jsom2S1dVJlRmNTT3dma3M/view?usp=sharing)
