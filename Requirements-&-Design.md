@@ -2,8 +2,8 @@
 
 ## Elaborated Use Cases
 [UC-1 Rate/Review](https://docs.google.com/document/d/1y4Mfmz8x1AJFP2Xq8xaGjOQdJfVxIi27R4NIr2c3AcE/edit?usp=sharing)<br>
-[UC-2 Create Account (Page 3)](https://drive.google.com/file/d/0B-6M5jsom2S1YXBIaTJjdHFDUFk/view?usp=sharing)<br>
-[UC-6 Movie Search and Use Case Diagram](https://drive.google.com/file/d/0BwvUAe1xEifHNHNFY1B6Q1h3ZU0/view) (Page 2)
+[UC-2 Create Account](https://drive.google.com/file/d/0B-6M5jsom2S1YXBIaTJjdHFDUFk/view?usp=sharing) (Page 3)<br>
+[UC-6 Movie Search and Use Case Diagram](https://drive.google.com/file/d/0B-6M5jsom2S1dXdKOWZQZ0hqWE0/view?usp=sharing) (Page 2)
 
 ## Cucumber Acceptance Tests
 [Review](https://github.com/zacleids/friendtrest/blob/master/src/test/resources/feature/review/Review.feature)<br>
