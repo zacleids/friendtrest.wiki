@@ -2,6 +2,7 @@
 
 ## Elaborated Use Cases
 [UC-1 Rate/Review](https://docs.google.com/document/d/1y4Mfmz8x1AJFP2Xq8xaGjOQdJfVxIi27R4NIr2c3AcE/edit?usp=sharing)<br>
+[UC-2 Create Account (Page 3)](https://drive.google.com/file/d/0B-6M5jsom2S1YXBIaTJjdHFDUFk/view?usp=sharing)<br>
 [UC-6 Movie Search and Use Case Diagram](https://drive.google.com/file/d/0BwvUAe1xEifHNHNFY1B6Q1h3ZU0/view) (Page 2)
 
 ## Cucumber Acceptance Tests
@@ -18,7 +19,8 @@
 [Search Page](https://csumb.mybalsamiq.com/mockups/5038875.png?key=8af52ce68be2c8687a14cbd500a8b2c0202d1430)<br>
 [Item Adder](https://csumb.mybalsamiq.com/mockups/5038901.png?key=7a887398afd31b4d5ff41c2cef64bf9c67be35f2)<br>
 
-## UML
+## UML/Sequence
 [headtail Functionality](https://drive.google.com/file/d/0ByUPNqQxRJXzemE0WEVHZ1BDaVU/view?usp=sharing)<br>
 [Search Back-end](https://drive.google.com/file/d/0ByUPNqQxRJXzQWt0aEtmUnpDb2s/view)<br>
-[Item UML and Search Sequence](https://drive.google.com/file/d/0BwvUAe1xEifHU2c2XzRib2tCcFE/view)
+[Item UML and Search Sequence](https://drive.google.com/file/d/0BwvUAe1xEifHU2c2XzRib2tCcFE/view)<br>
+[Account/Admin/Review](https://drive.google.com/file/d/0B-6M5jsom2S1dVJlRmNTT3dma3M/view?usp=sharing)
