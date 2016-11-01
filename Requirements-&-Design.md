@@ -1,13 +1,13 @@
 [System Requirements and Use Cases](https://docs.google.com/document/d/1T6TeWFS33apqsEnqIurn4kMBC3RCN3H_0vY6P3rpLOE/edit?usp=sharing)
 
-### Elaborated Use Cases
+## Elaborated Use Cases
 [UC-1 Rate/Review](https://docs.google.com/document/d/1y4Mfmz8x1AJFP2Xq8xaGjOQdJfVxIi27R4NIr2c3AcE/edit?usp=sharing) (See above for Use Case Table)
 
-### Cucumber Acceptance Tests
+## Cucumber Acceptance Tests
 [Review](https://github.com/zacleids/friendtrest/blob/master/src/test/resources/feature/review/Review.feature)<br>
 [Submit](https://github.com/zacleids/friendtrest/blob/master/src/test/resources/feature/submit/Submit.feature)
 
-### Wireframes
+## Wireframes
 [Dashboard](https://csumb.mybalsamiq.com/mockups/5033558.png?key=31d0dbbfb9f540886d76b8ceea787c7b719f1c7a)<br>
 [Head and Tail](https://csumb.mybalsamiq.com/mockups/5033767.png?key=21c99923e5bcc764be81d778bc82cbd72ea32731)<br>
 [View Friend](https://csumb.mybalsamiq.com/mockups/5037186.png?key=3a52203d38e4b12d0346c456cf2652a6a6de5295)<br>
