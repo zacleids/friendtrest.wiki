@@ -1,6 +1,6 @@
 #frend(ə)rəst - CST 438
 
-[Login to frend(ə)rəst](http://cst438webapp-env.us-west-1.elasticbeanstalk.com/login.html)
+[Login to frend(ə)rəst](http://friendtrest.us-west-1.elasticbeanstalk.com/login.html)
 
 [CircleCI](https://circleci.com/gh/zacleids/friendtrest)
 
