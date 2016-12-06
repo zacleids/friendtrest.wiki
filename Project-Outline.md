@@ -1,6 +1,6 @@
 #Semester Project Outline
 
-Zac Leids, Cody Patterson, Sean Towne, Austin Zielinski
+Zac Leids, Cody Patterson, ~~Sean Towne~~, Austin Zielinski
 
 ##Functionality
 *A social network that revolves around users reviews  
@@ -25,8 +25,8 @@ Zac Leids, Cody Patterson, Sean Towne, Austin Zielinski
 ##Final Project Goals
 *Web interface  
 *Friends, news feed, Facebook integration  
-*Users can add reviewable objects  
-*Admin can approve and merge reviewable objects  
+*Users can search for different types of media
+*Users can add reviews
 
 ##Midpoint Milestone Goals
 *2 accounts connected each having added reviews  
