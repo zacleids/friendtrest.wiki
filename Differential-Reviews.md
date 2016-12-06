@@ -12,3 +12,6 @@ Code to add and delete items from the database:<br>
 
 Changed code so that one js script will generate the nav bar for every page:<br>
 [http://csumbse.net/D138](http://csumbse.net/D138)
+
+Added more tests for code coverage:<br>
+[http://csumbse.net/D667](http://csumbse.net/D667)
