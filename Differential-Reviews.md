@@ -15,3 +15,6 @@ Changed code so that one js script will generate the nav bar for every page:<br>
 
 Added more tests for code coverage:<br>
 [http://csumbse.net/D667](http://csumbse.net/D667)
+
+Beautified the search page:<br>
+[http://csumbse.net/D585](http://csumbse.net/D585)
