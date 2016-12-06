@@ -21,3 +21,9 @@ Beautified the search page:<br>
 
 Made changes to circle.yml and some js:<br>
 [http://csumbse.net/D576](http://csumbse.net/D576)
+
+Wrote Integration Test for Facebook Login:<br>
+[http://csumbse.net/D206](http://csumbse.net/D206)
+
+Heavily cleaned HTML and CSS styling:<br>
+[http://csumbse.net/D138](http://csumbse.net/D138)
