@@ -1,3 +1,27 @@
+##2016-12-3
+
+- Planning presentation
+	- Austin
+		- User Story
+	- Cody
+		- Demo (How it works)
+	- Zac
+		- Technologies
+
+
+##2016-11-15
+
+- Planning out final tasks
+	- Austin
+		- Integrating Reviews with Items
+		- Placing review function on the main page
+	- Cody
+		- Creating User accounts in our own DB in the FB login process
+		- Beautify everyone's page who needs it after they're done with functionality
+	- Zac
+		- Finish OMDB integration
+		- Finish search page functionality
+
 ##2016-10-27
 
 - Intervention with Sean
@@ -86,4 +110,3 @@
 	- Cody
 		- Login
 		- Account Edit
-
