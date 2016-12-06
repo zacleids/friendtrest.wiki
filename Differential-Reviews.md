@@ -18,3 +18,6 @@ Added more tests for code coverage:<br>
 
 Beautified the search page:<br>
 [http://csumbse.net/D585](http://csumbse.net/D585)
+
+Made changes to circle.yml and some js:<br>
+[http://csumbse.net/D576](http://csumbse.net/D576)
